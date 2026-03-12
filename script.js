@@ -10,11 +10,11 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('load', () => {
         setTimeout(() => {
             loader.classList.add('hidden');
-        }, 1200);
+        }, 3500);
     });
     // Fallback if load event was already fired
     if (document.readyState === 'complete') {
-        setTimeout(() => loader.classList.add('hidden'), 1200);
+        setTimeout(() => loader.classList.add('hidden'), 3500);
     }
 
     // -------- CUSTOM CURSOR --------

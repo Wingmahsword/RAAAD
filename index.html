@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>RAAAD! Energy — Natural Fuel, Unfiltered Energy</title>
+    <title>RAAAD! Energy â Natural Fuel, Unfiltered Energy</title>
     <meta name="description"
         content="RAAAD! is a naturally-sourced caffeine energy drink designed for the next generation. Clean energy, bold taste, zero compromise." />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='none' stroke='%23F5F5F7' stroke-width='2'/><circle cx='50' cy='50' r='35' fill='none' stroke='%23F5F5F7' stroke-width='1'/></svg>" />
     <!-- Three.js for WebGL 3D Can -->
     <script type="importmap">
     {
@@ -24,8 +24,55 @@
 <body>
 
     <!-- LOADER -->
-    <div class="loader" id="loader">
-        <span class="loader-text">RAAAD!</span>
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-bg-noise"></div>
+        <div class="longfazers">
+            <span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="loader-decor-top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                <rect x="9" y="9" width="6" height="6"></rect>
+                <line x1="9" y1="1" x2="9" y2="4"></line>
+                <line x1="15" y1="1" x2="15" y2="4"></line>
+                <line x1="9" y1="20" x2="9" y2="23"></line>
+                <line x1="15" y1="20" x2="15" y2="23"></line>
+                <line x1="20" y1="9" x2="23" y2="9"></line>
+                <line x1="20" y1="14" x2="23" y2="14"></line>
+                <line x1="1" y1="9" x2="4" y2="9"></line>
+                <line x1="1" y1="14" x2="4" y2="14"></line>
+            </svg>
+            <div class="latency">LATENCY: 14ms</div>
+        </div>
+
+        <div class="loader-brand">
+            <div class="loader-brand-icon">◆</div>
+            <span>RAAAD!</span>
+        </div>
+
+        <div class="loader-decor-bottom">
+            <div class="status-ind"><span class="status-dot"></span> SYSTEMS NOMINAL</div>
+            <div class="status-code">X-RAY DELTA 4.0 // VECTOR PROTOCOL</div>
+        </div>
+
+        <div class="loader-container">
+            <div class="speeder-loader">
+                <span><span></span><span></span><span></span><span></span></span>
+                <div class="base"><span></span>
+                    <div class="face"></div>
+                </div>
+            </div>
+
+            <div class="loader-content">
+                <h1 class="loader-title">Processing Request</h1>
+                <p class="loader-subtitle">Synchronizing with global neural networks</p>
+                <div class="loader-progress">
+                    <div class="loader-progress-bar"></div>
+                </div>
+            </div>
+        </div>
     </div>
 
     <!-- NOISE OVERLAY -->
@@ -44,7 +91,7 @@
             <li><a href="#product">Product</a></li>
             <li><a href="#cta">Shop</a></li>
         </ul>
-        <a href="#cta" class="nav-cta">Get Yours</a>
+        <a href="#cta" class="btn-chrome"><span>Get Yours</span></a>
     </nav>
 
     <!-- HERO -->
@@ -68,7 +115,7 @@
         </svg>
 
         <div class="hero-content">
-            <p class="hero-badge">★ Naturally Sourced Caffeine</p>
+            <p class="hero-badge">◆ Naturally Sourced Caffeine</p>
             <h1 class="hero-title">RAAAD<span class="accent">!</span></h1>
             <!-- WebGL 3D Can replaces static image -->
             <div class="hero-webgl-container" id="heroWebGL"></div>
@@ -101,88 +148,74 @@
 
     <!-- ABOUT -->
     <section class="about" id="about">
-        <div class="about-text" data-animate>
-            <p class="about-label">The Story</p>
-            <h2 class="about-heading">Energy drinks got boring.<br />We made them <em>RAAAD.</em></h2>
+        <div class="about-text liquid-blob" data-animate>
+            <p class="about-label">>>> DECODED LOG</p>
+            <h2 class="about-heading glitch-text" data-text="ENERGY IS BROKEN.">Energy is broken.<br />We made it <em>ACID.</em></h2>
             <p class="about-desc">
-                Born from the frustration of <strong>synthetic, sugar-loaded energy drinks</strong> that promise the
-                world and deliver a crash. RAAAD! is powered by <strong>naturally-sourced caffeine</strong> from green
-                tea and guarana — delivering smooth, sustained energy without the jitters. Every sip is clean,
+                Born from the frustration of <strong>synthetic, sugar-loaded</strong> garbage that promises the
+                world and delivers a crash. RAAAD! is powered by <strong>hyper-extracted</strong> green
+                tea and guarana  delivering chaotic, sustained velocity without the jitters. Every drop is lethal,
                 transparent, and unapologetically bold.
             </p>
         </div>
         <div class="about-image-wrap" data-animate>
-            <img src="images/beach-can.jpg" alt="RAAAD! energy can on a beach with ocean waves crashing around it" />
+            <img src="images/trans-can.png" alt="RAAAD! transparent can floating" />
         </div>
     </section>
 
-    <!-- FEATURES / INGREDIENTS -->
+    <!-- FEATURES -->
     <section class="features" id="features">
         <div class="features-header" data-animate>
-            <p class="features-label">What's Inside</p>
-            <h2 class="features-title">Transparent ingredients.<br />Nothing to hide.</h2>
+            <p class="features-label">SYS_CHK // 0xFFA</p>
+            <h2 class="features-title glitch-text" data-text="THE RAW DATA">The Raw Data</h2>
         </div>
-
-        <div class="features-grid">
-            <div class="feature-card" data-animate data-delay="0">
-                <div class="feature-icon">🍵</div>
-                <h3>Green Tea Caffeine</h3>
-                <p>Naturally extracted for a smooth, sustained energy lift without the crash. 160mg per can.</p>
+            <div class="feature-card" data-animate>
+                <i class="feature-icon">01</i>
+                <h3 class="feature-title">72mg Velocity</h3>
+                <p class="feature-desc">Precisely calibrated natural caffeine extract. No heart-attacks, just sustained, high-frequency focus.</p>
             </div>
-            <div class="feature-card" data-animate data-delay="100">
-                <div class="feature-icon">🌿</div>
-                <h3>Guarana Extract</h3>
-                <p>Amazonian superfuel that sharpens focus and keeps you locked in for hours.</p>
+            <div class="feature-card" data-animate style="transition-delay: 0.1s;">
+                <i class="feature-icon">02</i>
+                <h3 class="feature-title">Zero Sugar</h3>
+                <p class="feature-desc">Sweetened with next-gen neuro-compounds (erythritol & monk fruit). 0g sugar. 0g BS.</p>
             </div>
-            <div class="feature-card" data-animate data-delay="200">
-                <div class="feature-icon">⚡</div>
-                <h3>B-Vitamin Complex</h3>
-                <p>B6, B12, and Niacin to convert energy efficiently so your body actually uses it.</p>
-            </div>
-            <div class="feature-card" data-animate data-delay="300">
-                <div class="feature-icon">💧</div>
-                <h3>Electrolyte Blend</h3>
-                <p>Stay hydrated while you hustle. Sodium, potassium, and magnesium in every can.</p>
-            </div>
-            <div class="feature-card" data-animate data-delay="400">
-                <div class="feature-icon">🚫</div>
-                <h3>Zero Sugar</h3>
-                <p>Sweetened with natural stevia. No artificial sweeteners, no hidden sugars, no guilt.</p>
-            </div>
-            <div class="feature-card" data-animate data-delay="500">
-                <div class="feature-icon">🧊</div>
-                <h3>Clean Formula</h3>
-                <p>No taurine, no artificial colors, no preservatives. Just clean, honest energy.</p>
+            <div class="feature-card" data-animate style="transition-delay: 0.2s;">
+                <i class="feature-icon">03</i>
+                <h3 class="feature-title">Nootropic Core</h3>
+                <p class="feature-desc">L-Theanine bonded with B-Vitamins to lock in your tunnel vision and eliminate crash protocol.</p>
             </div>
         </div>
     </section>
 
-    <!-- PRODUCT SHOWCASE -->
-    <section class="product-showcase" id="product">
-        <div class="product-header" data-animate>
+    <!-- FULL-WIDTH STACKED PRODUCT SHOWCASE -->
+    <section class="stacked-showcase" id="product">
+        <div class="stacked-header" data-animate>
             <p class="product-label">The Product</p>
             <h2 class="product-title">Every can tells a story.</h2>
         </div>
 
-        <div class="product-cards">
-            <div class="product-card" data-animate>
-                <div class="product-card-image">
-                    <img src="images/hero-cans.jpg" alt="RAAAD! Original — silver cans with transparent art design" />
-                </div>
-                <div class="product-card-body">
-                    <span class="product-card-tag">Original</span>
+        <div class="stacked-container">
+            <div class="stacked-image-wrap" data-animate>
+                <img src="images/trans-can-2.png" alt="RAAAD! Original â transparent design floating in water" />
+                <div class="stacked-caption">
                     <h3>RAAAD! Classic</h3>
-                    <p>The OG. Clean, crisp, and packed with naturally-sourced energy. The can that started it all.</p>
+                    <p>Clean, crisp, and packed with 72mg naturally-sourced caffeine.</p>
                 </div>
             </div>
-            <div class="product-card" data-animate>
-                <div class="product-card-image">
-                    <img src="images/beach-can.jpg" alt="RAAAD! can on a beach — built for adventure" />
-                </div>
-                <div class="product-card-body">
-                    <span class="product-card-tag">Lifestyle</span>
+
+            <div class="stacked-image-wrap" data-animate>
+                <img src="images/beach-can.jpg" alt="RAAAD! energy can on a beach with ocean waves" />
+                <div class="stacked-caption">
                     <h3>Made for Movement</h3>
-                    <p>From the surf to the studio, RAAAD! goes where you go. No limits, no crashes, no excuses.</p>
+                    <p>From the surf to the studio, RAAAD! goes where you go.</p>
+                </div>
+            </div>
+
+            <div class="stacked-image-wrap" data-animate>
+                <img src="images/trans-can.png" alt="RAAAD! translucent can blending with environment" />
+                <div class="stacked-caption">
+                    <h3>Zero Guilt</h3>
+                    <p>No limits, no crashes. Just unadulterated energy.</p>
                 </div>
             </div>
         </div>
@@ -191,7 +224,7 @@
     <!-- STATS -->
     <div class="stats" data-animate>
         <div class="stat-item">
-            <div class="stat-number" data-count="160">0</div>
+            <div class="stat-number" data-count="72">0</div>
             <div class="stat-label">MG Caffeine</div>
         </div>
         <div class="stat-item">
@@ -217,44 +250,34 @@
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="footer-inner">
+        <div class="footer-grid">
             <div class="footer-brand">
-                <div class="footer-brand-name">RAAAD<span>!</span></div>
-                <p class="footer-brand-desc">Naturally-sourced energy for the ones who refuse to slow down. Clean
-                    ingredients, bold design, zero compromise.</p>
+                <a href="#" class="nav-logo">RAAAD<span>!</span></a>
+                <p class="footer-desc">
+                    High-voltage liquid fuel born for the digital underground. Not for the faint of heart.
+                </p>
             </div>
-            <div class="footer-col">
-                <h4>Product</h4>
-                <ul>
-                    <li><a href="#">Original</a></li>
-                    <li><a href="#">Citrus Burst</a></li>
-                    <li><a href="#">Berry Rush</a></li>
-                    <li><a href="#">Tropical Storm</a></li>
+            <div class="footer-links-col">
+                <h4 class="footer-title">NAVIGATION</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">Story</a></li>
+                    <li><a href="#features">Data</a></li>
+                    <li><a href="#product">Armory</a></li>
                 </ul>
             </div>
-            <div class="footer-col">
-                <h4>Company</h4>
-                <ul>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Careers</a></li>
-                    <li><a href="#">Press</a></li>
-                    <li><a href="#">Contact</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Social</h4>
-                <ul>
+            <div class="footer-links-col">
+                <h4 class="footer-title">NETWORK</h4>
+                <ul class="footer-links">
                     <li><a href="#">Instagram</a></li>
                     <li><a href="#">TikTok</a></li>
-                    <li><a href="#">Twitter</a></li>
-                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">Twitter/X</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <span class="footer-copy">© 2026 RAAAD! Energy. All rights reserved.</span>
+            <p>&copy; 2026 RAAAD! ENERGY. ALL RIGHTS RESERVED.</p>
+            <p>DESIGNED IN THE VOID</p>
         </div>
-        <div class="footer-ghost">RAAAD!</div>
     </footer>
 
     <script src="script.js"></script>

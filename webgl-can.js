@@ -167,7 +167,7 @@ const canGeo = createCanGeometry();
 
 // -------- TEXTURES --------
 const textureLoader = new THREE.TextureLoader();
-const labelTexture = textureLoader.load('images/hero-cans.jpg', (tex) => {
+const labelTexture = textureLoader.load('images/trans-can.png', (tex) => {
     tex.colorSpace = THREE.SRGBColorSpace;
     tex.wrapS = THREE.RepeatWrapping;
     tex.wrapT = THREE.ClampToEdgeWrapping;
